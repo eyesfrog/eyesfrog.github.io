@@ -58,7 +58,7 @@ al_folio:
     allow_remote_loader: true
   features:
     cv:
-      enabled: true
+      enabled: false
     distill:
       enabled: true
   compat:
@@ -206,6 +206,11 @@ kramdown:
 include: ["_pages"]
 exclude:
   - al-folio-upgrade-report.md
+  # Temporarily hide the CV page and downloads.
+  - _pages/cv.md
+  - assets/json/resume.json
+  - assets/pdf/CV.pdf
+  - assets/rendercv/rendercv_output/
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
